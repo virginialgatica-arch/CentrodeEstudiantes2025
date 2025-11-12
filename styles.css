@@ -1,0 +1,242 @@
+/* --- Colores base --- */
+:root {
+    --azul-fuerte: #1E3A8A;
+    --azul-claro: #3B82F6;
+    --gris-claro: #f0f0f0;
+    --texto-oscuro: #222;
+    --blanco: #ffffff;
+    --rojo-error: #e53935;
+}
+
+/* --- Estilo general --- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--gris-claro);
+    color: var(--texto-oscuro);
+}
+
+/* --- Menú superior --- */
+header {
+    background-color: var(--azul-fuerte);
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--blanco);
+    font-weight: bold;
+    background-color: var(--azul-claro);
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+    background-color: var(--blanco);
+    color: var(--azul-fuerte);
+}
+
+nav a.active {
+    background-color: var(--blanco);
+    color: var(--azul-fuerte);
+    transform: translateY(-2px);
+}
+
+/* --- Sección principal --- */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--blanco);
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    font-weight: 900;
+}
+
+.frase {
+    font-style: italic;
+    color: var(--azul-fuerte);
+    font-weight: 600;
+}
+
+.escuela {
+    color: #555;
+}
+
+/* --- Secciones mensaje --- */
+.mensaje-motivacional, .mensaje-secundario {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: var(--blanco);
+    margin: 10px auto;
+}
+
+.mensaje-motivacional h2 {
+    font-size: 1.5em;
+    color: var(--azul-fuerte);
+}
+
+.mensaje-motivacional h3 {
+    margin-top: 15px;
+    font-weight: 900;
+}
+
+.mensaje-secundario p {
+    margin-top: 15px;
+}
+
+.frase-secundaria {
+    font-style: italic;
+    color: var(--azul-fuerte);
+    margin-top: 10px;
+}
+
+/* --- Sección foro --- */
+.foro-cta {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.boton-foro {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--azul-claro);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-foro:hover {
+    background-color: var(--azul-fuerte);
+}
+
+/* --- Pie de página --- */
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--azul-fuerte);
+    color: var(--blanco);
+    padding: 30px 10px;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer li {
+    margin: 5px 0;
+}
+
+.logo-footer {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* --- Formularios generales (foro, login, registro) --- */
+.form-container {
+    max-width: 400px;
+    margin: 30px auto;
+    background-color: var(--blanco);
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--azul-fuerte);
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"],
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--azul-claro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-container button:hover {
+    background-color: var(--azul-fuerte);
+}
+
+.error, .success {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: var(--rojo-error);
+}
+
+.success {
+    color: green;
+}
+
+/* --- Comentarios --- */
+.comentarios {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 10px;
+    color: var(--texto-oscuro); /* Aseguramos visibilidad del texto */
+}
+
+.comentario {
+    background-color: var(--blanco);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.05);
+}
+
+.comentario strong {
+    color: var(--azul-fuerte);
+}
+
+.comentario p {
+    color: var(--texto-oscuro); /* Texto visible */
+}
+
+.comentario img {
+    max-width: 200px;
+    margin-top: 10px;
+    display: block;
+}
